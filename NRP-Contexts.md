@@ -1,6 +1,8 @@
 In NRP, we did not want to require business-as-usual. We wanted to empower new kinds of organizations.
 
-So instead of Company as the default organization, we created something called a Context. Everything in NRP happens in a Context. Contexts are also nestable: one context can contain other contexts.
+So instead of Company as the default organization, we created something called a Context. Depending on the situation, any type of organization can be a Context. 
+
+Everything in NRP happens in a Context. Contexts are also nestable: one context can contain other contexts.
 
 So, for example, the hand-drawn circles in this organization graph are all contexts.
 
