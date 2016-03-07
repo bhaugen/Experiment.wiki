@@ -10,4 +10,4 @@ So, for example, the hand-drawn circles in this organization graph are all conte
 
 Everything in the graph belongs to the Freedom Coop context. Node A, Node B and Tech Team are all separate contexts, but all belong to Freedom Coop.
 
-We want to implement permissions in the Freedom Coop NRP for limiting visibility (what a user can access), authorization (what a user can do), and assignments (what work will be offered to each user). Contexts might be a good basis for a permission structure.
+We want to implement compartments and permissions in the Freedom Coop NRP for limiting visibility (what a user can access), authorization (what a user can do), and assignments (what work will be offered to each user). Contexts might be a good basis for a permission structure.
